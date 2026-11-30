@@ -12,7 +12,7 @@ GitHub Actions builds `master` with Jekyll and publishes it through GitHub Pages
 
 ## Development
 
-With Ruby 4.0, run `bundle install` and `bundle exec jekyll serve` from the repository root. In a pull request,
+With Ruby 4.0, run `bundle install` and `bundle exec jekyll build` from the repository root. In a pull request,
 the Jackal preview comment links to the exact rendered build. Run the project site checks with `npm test`.
 
 The theme follows the device preference until the visitor selects a light or dark mode. The selection is
