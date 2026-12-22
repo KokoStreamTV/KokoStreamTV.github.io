@@ -18,6 +18,10 @@ test('all page anchors and local assets resolve, including stylesheet font asset
     await access(new URL('../assets/' + match[1], import.meta.url));
   }
   assert.match(html, /^layout: landing$/m);
+  const config = await readFile(new URL('../_config.yml', import.meta.url), 'utf8');
+  for (const [, id] of config.matchAll(/url: "\/#([^"]+)"/g)) assert.ok(ids.includes(id), 'Missing ' + id);
+  const cards = await readFile(new URL('../_data/media_categories.yml', import.meta.url), 'utf8');
+  for (const [, icon] of cards.matchAll(/icon: "([^"]+)"/g)) assert.ok(ids.includes(icon), 'Missing ' + icon);
 });
 
 test('project actions work without JavaScript and do not promise a finished release', async () => {

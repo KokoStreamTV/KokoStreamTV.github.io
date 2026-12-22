@@ -5,6 +5,43 @@ theme: jekyll-theme-jackal
 
 jackal:
   copyright: LizardByte
+  product:
+    social: []
+    name: Koko
+    brand_styles: /assets/koko-brand.css
+    icons: koko-icons.html
+    url: /
+    logo: /assets/koko.svg
+    icon: /assets/koko.svg
+    nav:
+      - label: "The collection"
+        url: "/#collection"
+      - label: "Development"
+        url: "/#development"
+      - label: "Support"
+        url: "/#support"
+    action:
+      label: "GitHub"
+      url: "https://github.com/KokoStreamTV/Koko"
+    footer:
+      logo_size: 35
+      tagline: Your media. At home.
+      action:
+        label: "Website source"
+        url: "https://github.com/KokoStreamTV/KokoStreamTV.github.io"
+      links:
+        - label: "Explore projects"
+          url: "/"
+          scope: umbrella
+        - label: "Get support"
+          url: "/support/"
+          scope: umbrella
+        - label: "Privacy"
+          url: "/privacy/"
+          scope: umbrella
+        - label: "Terms"
+          url: "/terms/"
+          scope: umbrella
   umbrella:
     name: LizardByte
     url: https://app.lizardbyte.dev/
