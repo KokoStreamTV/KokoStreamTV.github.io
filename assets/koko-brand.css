@@ -1,0 +1,4 @@
+:root {
+  --jackal-subtle: light-dark(#687160, #8e9b86);
+  --jackal-panel-glow: light-dark(#9bcc6426, #9bcc6411);
+}
