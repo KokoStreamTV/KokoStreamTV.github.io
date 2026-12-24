@@ -5,6 +5,27 @@ theme: jekyll-theme-jackal
 
 jackal:
   copyright: LizardByte
+  colors:
+    light:
+      background: "#f6f7f2"
+      text: "#20271f"
+      muted: "#606b5d"
+      surface: "#edf0e7"
+      border: "#d8dfd1"
+      accent: "#426b2a"
+      button: "#22301d"
+      on-button: "#f6f7f2"
+      button-hover: "#3c5133"
+    dark:
+      background: "#141812"
+      text: "#f0f2e9"
+      muted: "#a6afa0"
+      surface: "#1e251a"
+      border: "#343f2d"
+      accent: "#a9dd7a"
+      button: "#b4e287"
+      on-button: "#18210f"
+      button-hover: "#c8efa3"
   product:
     social: []
     name: Koko
